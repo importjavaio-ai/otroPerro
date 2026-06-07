@@ -1,0 +1,6 @@
+{
+  "name": "Perritos",
+  "description": "Una aplicación hermosa para descubrir fotos aleatorias de perritos por raza.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
